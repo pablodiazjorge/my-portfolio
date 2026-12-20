@@ -19,7 +19,7 @@ export const SITE_ORIGIN = 'https://www.pablodiazjorge.com';
  * fetch the current one. They are now served with `max-age=0,
  * must-revalidate`, so this only needs to change if that ever goes back.
  */
-export const I18N_VERSION = '2026-10-20';
+export const I18N_VERSION = '2026-12-20';
 
 /**
  * Cookie that stores an explicit language choice. It is read at the edge
